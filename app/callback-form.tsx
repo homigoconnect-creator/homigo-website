@@ -7,7 +7,7 @@ export default function CallbackForm({ services }: { services: string[] }) {
     event.preventDefault();
     const data = new FormData(event.currentTarget);
     const message = [
-      "Hello Homigo, I would like a pre-launch callback.",
+      "Hello Homigate, I would like a pre-launch callback.",
       `Name: ${data.get("name")}`,
       `Phone: ${data.get("phone")}`,
       `Area: ${data.get("area")}`,
@@ -24,7 +24,7 @@ export default function CallbackForm({ services }: { services: string[] }) {
       <label>Area in Kozhikode<input name="area" required /></label>
       <label>Service<select name="service" required defaultValue=""><option value="" disabled>Select</option>{services.map((service) => <option key={service}>{service}</option>)}</select></label>
       <label>Preferred callback time<select name="time" required defaultValue=""><option value="" disabled>Select</option><option>9 am–12 pm</option><option>12 pm–4 pm</option><option>4 pm–7 pm</option></select></label>
-      <label className="consent"><input name="consent" type="checkbox" required /> I agree to send these details to Homigo through WhatsApp for a callback.</label>
+      <label className="consent"><input name="consent" type="checkbox" required /> I agree to send these details to Homigate through WhatsApp for a callback.</label>
       <button type="submit">Continue on WhatsApp</button>
       <small>No booking or payment is created by this form.</small>
     </form>

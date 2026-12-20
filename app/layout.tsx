@@ -8,7 +8,7 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Homigo | Trusted Home Services in Kozhikode",
+  title: "Homigate | Trusted Home Services in Kozhikode",
   description: "Verified maids, electricians, plumbers and care professionals for homes in Kozhikode.",
 };
 
